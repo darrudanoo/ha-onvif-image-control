@@ -1,0 +1,48 @@
+consultar:
+  name: Inspect imaging settings
+  description: Read current ONVIF imaging settings and native limits without changing the camera.
+  fields:
+    camera:
+      name: ONVIF camera
+      required: true
+      selector:
+        entity:
+          filter:
+            - integration: onvif
+              domain: camera
+ajustar:
+  name: Adjust imaging settings
+  description: Validate and adjust only the specified imaging parameters, then read back the camera settings.
+  fields:
+    camera:
+      name: ONVIF camera
+      required: true
+      selector:
+        entity:
+          filter:
+            - integration: onvif
+              domain: camera
+    brilho:
+      name: Brightness
+      selector:
+        number:
+          mode: box
+          step: any
+    contraste:
+      name: Contrast
+      selector:
+        number:
+          mode: box
+          step: any
+    saturacao:
+      name: Color saturation
+      selector:
+        number:
+          mode: box
+          step: any
+    nitidez:
+      name: Sharpness
+      selector:
+        number:
+          mode: box
+          step: any

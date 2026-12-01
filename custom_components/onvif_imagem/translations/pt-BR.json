@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ONVIF Image Control",
+        "description": "Reutiliza as conexões ONVIF cadastradas. Não é necessário informar senhas nem adicionar as câmeras novamente. A instalação não altera a imagem."
+      }
+    },
+    "abort": {
+      "already_configured": "ONVIF Image Control já está configurado."
+    }
+  }
+}

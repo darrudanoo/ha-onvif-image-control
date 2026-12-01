@@ -1,0 +1,16 @@
+{
+  "domain": "onvif_imagem",
+  "name": "ONVIF Image Control",
+  "version": "0.1.0",
+  "config_flow": true,
+  "dependencies": [
+    "onvif"
+  ],
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "documentation": "https://github.com/darrudanoo/ha-onvif-image-control",
+  "issue_tracker": "https://github.com/darrudanoo/ha-onvif-image-control/issues",
+  "codeowners": [
+    "@darrudanoo"
+  ]
+}
