@@ -9,5 +9,41 @@
     "abort": {
       "already_configured": "ONVIF Image Control já está configurado."
     }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Programação das câmeras",
+        "description": "Selecione uma câmera para configurar. Repita para as demais e, por último, selecione Salvar e concluir. Câmeras não configuradas ficam desativadas.",
+        "data": {
+          "camera": "Câmeras ONVIF"
+        }
+      },
+      "camera": {
+        "title": "Configurar câmera",
+        "description": "{camera}\n\nValores atuais e limites: {details}\n\nEscolha a frequência e os valores desejados para restauração. A sugestão é o centro da faixa, não necessariamente o padrão de fábrica. Câmeras desativadas não serão alteradas.",
+        "data": {
+          "frequency": "Frequência de restauração",
+          "brilho": "Brilho",
+          "contraste": "Contraste",
+          "saturacao": "Saturação",
+          "nitidez": "Nitidez"
+        }
+      }
+    },
+    "error": {
+      "invalid_value": "Informe um valor dentro dos limites da câmera.",
+      "camera_unavailable": "Não é possível ativar esta câmera sem valores previamente validados. Tente novamente quando ela estiver online."
+    }
+  },
+  "selector": {
+    "frequency": {
+      "options": {
+        "disabled": "Desativado",
+        "hourly": "A cada hora",
+        "daily": "Diário",
+        "weekly": "Semanal"
+      }
+    }
   }
 }

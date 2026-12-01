@@ -9,5 +9,41 @@
     "abort": {
       "already_configured": "ONVIF Image Control is already configured."
     }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Camera schedules",
+        "description": "Select a camera to configure it. Repeat for other cameras, then select Save and finish to apply your changes. Unconfigured cameras are disabled.",
+        "data": {
+          "camera": "ONVIF cameras"
+        }
+      },
+      "camera": {
+        "title": "Configure camera",
+        "description": "{camera}\n\nCurrent values and limits: {details}\n\nChoose the frequency and desired restoration values. Suggested values are range midpoints, not guaranteed factory defaults. Disabled cameras will not be changed.",
+        "data": {
+          "frequency": "Restoration frequency",
+          "brilho": "Brightness",
+          "contraste": "Contrast",
+          "saturacao": "Color saturation",
+          "nitidez": "Sharpness"
+        }
+      }
+    },
+    "error": {
+      "invalid_value": "Enter a value within the camera's reported range.",
+      "camera_unavailable": "Cannot enable this camera without previously validated target values. Try again when it is online."
+    }
+  },
+  "selector": {
+    "frequency": {
+      "options": {
+        "disabled": "Disabled",
+        "hourly": "Hourly",
+        "daily": "Daily",
+        "weekly": "Weekly"
+      }
+    }
   }
 }
